@@ -19,7 +19,7 @@
 1. Set up board views, epics, and issues in week one. 
 2. Ensure that documentation is thorough and complete.
 3. Execute detailed research before settling on any final decisions.
-4. Act on feedback right away
+4. Try to distribute work evenly between epics.
 5. Teamwork and in-person collaboration are necessary.
 
 ## Themes for Final Presentation
